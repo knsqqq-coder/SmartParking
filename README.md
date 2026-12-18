@@ -1,0 +1,2 @@
+# SmartParking
+Almaty parkings
